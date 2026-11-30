@@ -170,7 +170,7 @@ TABULEIRO = f"""
 SERVICOS_RESUMO = [
     ("torre", "icone-peca", "Planos de captação", "Bronze, Prata ou Ouro: a gente vai até sua empresa, restaurante ou evento e volta com material pronto."),
     ("rainha", "icone-peca icone-peca--laranja", "Conteúdo mensal", "Postagens toda semana, com captação, edição e artes. Você só aprova."),
-    ("peao", "icone-peca icone-peca--roxo", "Vídeos avulsos", "Precisa de um vídeo só? Sem problema."),
+    ("cavalo", "icone-peca icone-peca--roxo", "Criação de sites", "Seu site rápido, bonito e pronto pro celular, com a cara do seu negócio."),
     ("coroa", "icone-peca icone-peca--noite", "StoryMaker", "Cobertura de stories do seu evento, ao vivo, em pacotes de 2h, 4h ou 6h."),
 ]
 
@@ -237,7 +237,7 @@ INICIO = f"""
     <div class="grade grade--4">
 {cards_servicos()}
     </div>
-    <p class="mt-grande mb-0"><strong>Também fazemos design e sites.</strong> <a class="texto-laranja" href="servicos.html"><strong>Ver todos os serviços →</strong></a></p>
+    <p class="mt-grande mb-0"><strong>Também fazemos vídeos avulsos e design.</strong> <a class="texto-laranja" href="servicos.html"><strong>Ver todos os serviços →</strong></a></p>
   </div>
 </section>
 
@@ -250,7 +250,7 @@ INICIO = f"""
     <ol class="passos">
       <li><div class="card"><h3>Conversa</h3><p>Você conta do seu negócio e do que precisa.</p></div></li>
       <li><div class="card"><h3>Jogada</h3><p>A gente monta o plano e o roteiro.</p></div></li>
-      <li><div class="card"><h3>Gravação</h3><p>O Henrique vai até você com o equipamento.</p></div></li>
+      <li><div class="card"><h3>Gravação</h3><p>Nossa equipe vai até você com o equipamento.</p></div></li>
       <li><div class="card"><h3>Xeque-mate</h3><p>Você recebe tudo editado e pronto pra postar.</p></div></li>
     </ol>
   </div>
@@ -330,7 +330,7 @@ SERVICOS = f"""
       <span class="selo">Planos mensais de conteúdo</span>
       <h2 id="mensal-titulo">Seu perfil ativo o mês todo.</h2>
       <p>Sem você se preocupar. Inclui captação, edição, artes e postagens recorrentes.</p>
-      <p><span class="a-definir">quantidade de posts e vídeos por mês a definir</span></p>
+      <p>Definimos um plano personalizado para a sua necessidade.</p>
       {botao_whats("Quero conteúdo todo mês", "botao", "Oi, XM! Vim pelo site e quero saber dos planos mensais de conteúdo.")}
     </div>
     <div class="card card--branco">
@@ -381,7 +381,7 @@ SERVICOS = f"""
     <div class="faq">
       <details><summary>Vocês atendem fora de Indaiatuba?</summary><p>Sim, atendemos Campinas e região. <span class="a-definir">confirmar raio</span></p></details>
       <details><summary>Preciso aparecer nos vídeos?</summary><p>Não é obrigatório. A gente ajuda a achar o formato que combina com você.</p></details>
-      <details><summary>Quanto tempo leva pra receber o material?</summary><p><span class="a-definir">prazo médio de entrega a definir</span></p></details>
+      <details><summary>Quanto tempo leva pra receber o material?</summary><p>Depende do tipo de entrega de cada contrato. A gente combina os prazos com você em reunião.</p></details>
       <details><summary>Posso trocar de plano depois?</summary><p><span class="a-definir">resposta a definir</span></p></details>
     </div>
   </div>
