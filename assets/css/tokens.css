@@ -1,0 +1,41 @@
+/* ==========================================================================
+   XM Produções — tokens da identidade visual (V2, provisória)
+
+   Este é o ÚNICO lugar para trocar cores, fontes e sombras do site.
+   Quando o designer ajustar a identidade, basta mudar os valores abaixo.
+   Se trocar as fontes, atualize também o link do Google Fonts no <head>
+   de cada página (procure por "fonts.googleapis.com").
+   ========================================================================== */
+
+:root {
+  /* Cores da marca */
+  --roxo-rei: #4B1D8F;       /* cor principal, fundos de destaque */
+  --laranja-xeque: #FF7A1A;  /* ações, botões, sombras em fundo escuro */
+  --amarelo-lance: #FFC83D;  /* selos, detalhes, coroa */
+  --azul-noite: #1E1B4B;     /* texto, fundos escuros, sombras em fundo claro */
+  --creme: #FFF8EC;          /* fundo claro padrão */
+  --laranja-texto: #BF4F00;  /* SOMENTE texto laranja sobre fundo claro */
+  --branco: #FFFFFF;
+
+  /* Fontes */
+  --fonte-titulo: "Unbounded", "Arial Black", system-ui, sans-serif;
+  --fonte-texto: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --peso-titulo: 800;
+
+  /* Sombras duras (sem desfoque, para baixo e à direita) */
+  --sombra-card: 6px;
+  --sombra-botao: 4px;
+  --sombra-selo: 3px;
+
+  /* Bordas e cantos */
+  --borda: 3px;
+  --raio: 14px;
+  --raio-pequeno: 10px;
+
+  /* Inclinações dos selos */
+  --inclina-selo: -3deg;
+  --inclina-selo-2: 3deg;
+
+  /* Largura máxima do conteúdo */
+  --largura: 1140px;
+}
