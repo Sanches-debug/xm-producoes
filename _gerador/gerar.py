@@ -439,12 +439,12 @@ SOBRE = f"""
     <div>
       <span class="selo selo--laranja">Nossa história</span>
       <h2 id="hist-titulo">Antes de ser empresa, a XM foi um casal.</h2>
-      <p>A Lorena e o Henrique começaram a namorar em 2020 e sempre gostaram de criar juntos. Em 2022 essa parceria ganhou palco no Checkmate, nosso canal na Twitch. Em 2024 o canal virou a XM Produções, e em 2026 o Café entrou como sócio e o time ficou completo.</p>
+      <p>A Lorena e o Henrique começaram a namorar em 2020 e sempre gostaram de criar juntos. Em 2022 essa parceria ganhou palco no Xeque_Mate_, nosso canal na Twitch. Em 2024 o canal virou a XM Produções, e em 2026 o Café entrou como sócio e o time ficou completo.</p>
       <p class="mb-0"><strong>Nosso propósito é simples:</strong> descomplicar o marketing para quem acha que precisa de uma agência para crescer.</p>
     </div>
     <ol class="passos" style="grid-template-columns:1fr">
       <li><div class="card"><h3>2020</h3><p>Lorena e Henrique começam a jogar juntos.</p></div></li>
-      <li><div class="card"><h3>2022</h3><p>Nasce o Checkmate, nosso canal na Twitch.</p></div></li>
+      <li><div class="card"><h3>2022</h3><p>Nasce o Xeque_Mate_, nosso canal na Twitch.</p></div></li>
       <li><div class="card"><h3>2024</h3><p>O canal vira a XM Produções.</p></div></li>
       <li><div class="card"><h3>2026</h3><p>O Café chega como sócio e o time fica completo.</p></div></li>
     </ol>
