@@ -458,3 +458,12 @@ h3 { font-size: clamp(1.1rem, 2.6vw, 1.3rem); }
 .menu a.botao:hover { background: var(--laranja-xeque); }
 @media (min-width: 960px) { .menu a.botao { font-size: .98rem; padding: 8px 18px; } }
 .plano__medalha { color: var(--azul-noite); }
+
+/* Moldura de foto */
+.foto-moldura { position: relative; margin: 48px 0 0; }
+.foto-moldura img {
+  width: 100%; height: auto; border-radius: var(--raio);
+  border: var(--borda) solid var(--azul-noite);
+  box-shadow: var(--sombra-card) var(--sombra-card) 0 var(--laranja-xeque);
+}
+.foto-moldura__selo { position: absolute; left: 16px; top: -16px; margin: 0; }

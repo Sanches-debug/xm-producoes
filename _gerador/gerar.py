@@ -13,7 +13,7 @@ from pathlib import Path
 from pecas import icone
 
 RAIZ = Path(__file__).resolve().parent.parent
-VERSAO = "1"  # aumente quando mudar CSS/JS para o navegador baixar de novo
+VERSAO = "2"  # aumente quando mudar CSS/JS para o navegador baixar de novo
 
 MENU = [
     ("index.html", "Início"),
@@ -447,6 +447,12 @@ SOBRE = f"""
       <li><div class="card"><h3>2024</h3><p>O canal vira a XM Produções.</p></div></li>
       <li><div class="card"><h3>2026</h3><p>O Café chega como sócio e o time fica completo.</p></div></li>
     </ol>
+  </div>
+  <div class="container">
+    <figure class="foto-moldura">
+      <img src="assets/fotos/lorena-e-henrique.jpg" srcset="assets/fotos/lorena-e-henrique-800.jpg 800w, assets/fotos/lorena-e-henrique.jpg 1400w" sizes="(min-width: 1140px) 1076px, 100vw" width="1400" height="649" loading="lazy" alt="Lorena e Henrique sorrindo no estúdio, com quadros de xadrez e luzes coloridas ao fundo">
+      <span class="selo foto-moldura__selo">Lorena e Henrique</span>
+    </figure>
   </div>
 </section>
 
